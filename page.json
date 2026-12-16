@@ -73,10 +73,10 @@
         "ru": "Бронирование"
       },
       "description": {
-        "tr": "Oda ve deneyim rezervasyon talebi (demo).",
-        "en": "Room and experience booking request (demo).",
+        "tr": "Oda ve deneyim rezervasyon talebi.",
+        "en": "Room and experience booking request.",
         "ar": "طلب حجز غرفة أو تجربة (تجريبي).",
-        "de": "Buchungsanfrage für Zimmer und Erlebnis (Demo).",
+        "de": "Buchungsanfrage für Zimmer und Erlebnis.",
         "ru": "Заявка на бронирование номера и опыта (демо)."
       },
       "path": "teklif-al",
