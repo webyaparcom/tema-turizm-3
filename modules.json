@@ -406,10 +406,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -434,11 +434,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -1370,10 +1370,10 @@
           "ru": "Номер разрешительного документа"
         },
         "permitDemo": {
-          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
-          "en": "Authorization no.: sample listing (DEMO)",
+          "tr": "Yetki belgesi no: örnek ilan",
+          "en": "Authorization no.: sample listing",
           "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)",
-          "de": "Zulassungsnr.: Beispielanzeige (DEMO)",
+          "de": "Zulassungsnr.: Beispielanzeige",
           "ru": "Номер разрешения: пример объявления (ДЕМО)"
         },
         "perMonth": {
@@ -1398,11 +1398,11 @@
           "ru": "Дата размещения"
         },
         "demoNote": {
-          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
-          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir.",
+          "en": "Listings on this page are fictional; authorization numbers are samples.",
           "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي).",
-          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele (DEMO).",
-          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров (DEMO)."
+          "de": "Die Anzeigen auf dieser Seite sind fiktiv; die Genehmigungsnummern sind Beispiele.",
+          "ru": "Объявления на этой странице вымышлены; номера разрешений приведены в качестве примеров."
         }
       },
       "version": "1.0.0",
@@ -2651,7 +2651,7 @@
           "ru": "Kayaev Göreme"
         },
         "panelText": {
-          "tr": "Görseller temsilidir; bu bir kurulum demosudur.",
+          "tr": "",
           "en": "Images are representative; this is a setup demo.",
           "ar": "الصور تمثيلية وهذا عرض تجريبي.",
           "de": "Die Bilder sind symbolisch; dies ist eine Einrichtungs-Demo.",
@@ -3035,7 +3035,7 @@
         "baslik": "",
         "metin": "",
         "hakkinda": {
-          "tr": "Göreme’de kayaya oyulmuş yedi odalı butik konak. İçerik, fiyatlar ve komşu işletmeler kurgusaldır. Görseller temsilîdir.",
+          "tr": "Göreme’de kayaya oyulmuş yedi odalı butik konak. İçerik, fiyatlar ve komşu işletmeler kurgusaldır.",
           "en": "A seven-room boutique house carved into the rock in Goreme. Content, prices and neighbouring businesses are fictional. Images are representative.",
           "ar": "بيت ضيافة صغير من سبع غرف منحوت في الصخر في غوريمه. المحتوى والأسعار والجهات المجاورة افتراضية. الصور تمثيلية.",
           "de": "Ein in den Fels gehauenes Boutique-Gästehaus mit sieben Zimmern in Göreme. Inhalt, Preise und Nachbarbetriebe sind fiktiv. Die Bilder sind symbolisch.",
@@ -3077,7 +3077,7 @@
         "nlShow": true,
         "nlGonderim": "mailto",
         "about": {
-          "tr": "Kayaev Göreme demo temadır; içerik kurgusaldır, görseller temsilîdir.",
+          "tr": "",
           "en": "Kayaev Goreme is a demo theme; content is fictional and images are representative.",
           "ar": "كاياييف غوريمه قالب تجريبي؛ المحتوى افتراضي والصور تمثيلية.",
           "de": "Kayaev Göreme ist ein Demo-Thema; der Inhalt ist fiktiv, die Bilder sind symbolisch.",
@@ -3134,7 +3134,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي.",
           "de": "Hinterlassen Sie Ihre E-Mail für neue Ankündigungen. Auf dieser Demo-Website werden keine Daten gespeichert.",
           "ru": "Оставьте e-mail, чтобы получать новые анонсы. На этом демо-сайте данные не сохраняются."
@@ -3289,7 +3289,7 @@
           "ru": "Осмотрите конак альбом за альбомом"
         },
         "metin": {
-          "tr": "Yedi kaya oda, taş avlu ve gün doğumu terası. Albüm kapağına dokunun; görseller tam ekran açılır, oklarla gezin. Görseller temsilîdir.",
+          "tr": "Yedi kaya oda, taş avlu ve gün doğumu terası. Albüm kapağına dokunun; görseller tam ekran açılır, oklarla gezin.",
           "en": "Seven rock rooms, a stone courtyard and a sunrise terrace. Tap an album cover; images open full screen, browse with the arrows. Images are representative.",
           "ar": "سبع غرف صخرية وفناء حجري وشرفة للشروق. المس غلاف الألبوم لتُفتح الصور بملء الشاشة، وتنقّل بالأسهم. الصور تمثيلية.",
           "de": "Sieben Felszimmer, ein Steinhof und eine Sonnenaufgangsterrasse. Tippen Sie auf ein Albumcover; Bilder öffnen sich im Vollbildmodus, blättern Sie mit den Pfeilen. Bilder sind repräsentativ.",
@@ -4019,10 +4019,10 @@
           "ru": "Информация об обработке данных"
         },
         "successText": {
-          "tr": "Talebiniz hazırlandı; rezervasyon konağın yazılı onayıyla kesinleşir. (Demo)",
-          "en": "Your request is ready; the booking is final once the house confirms in writing. (Demo)",
+          "tr": "Talebiniz hazırlandı; rezervasyon konağın yazılı onayıyla kesinleşir.",
+          "en": "Your request is ready; the booking is final once the house confirms in writing.",
           "ar": "طلبك جاهز؛ ويصبح الحجز نهائيًا بعد تأكيد البيت كتابيًا. (تجريبي)",
-          "de": "Ihre Anfrage wurde vorbereitet; die Reservierung gilt erst nach schriftlicher Bestätigung des Hauses. (Demo)",
+          "de": "Ihre Anfrage wurde vorbereitet; die Reservierung gilt erst nach schriftlicher Bestätigung des Hauses.",
           "ru": "Ваш запрос подготовлен; бронь подтверждается после письменного согласия особняка. (Демо)"
         },
         "konu": {
